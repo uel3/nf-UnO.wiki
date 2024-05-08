@@ -8,12 +8,17 @@ midas2_output
 > Read set (name)
 
 > > species
+
 > > > midas_run_species log (.log)
+
 > > > profile of species in read set from uhgg database (.tsv)
 
 > > snps
+
 > > > species pileup (.lz4)
+
 > > > midas_run_snps log (.log)
+
 > > > summary of species in reads from species profile (.tsv)
 ***
 
