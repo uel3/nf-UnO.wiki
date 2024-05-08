@@ -6,9 +6,11 @@ The directories listed below will be created in the results directory (provided 
 ## MIDAS2
 midas2_output
 > Read set (name)
+
 > > species
 > > > midas_run_species log (.log)
 > > > profile of species in read set from uhgg database (.tsv)
+
 > > snps
 > > > species pileup (.lz4)
 > > > midas_run_snps log (.log)
