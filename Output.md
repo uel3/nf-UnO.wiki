@@ -102,11 +102,11 @@ CheckM
 
 >unbinned lineage_wf (.tsv)
 
->refined bins lineage_wf
->>lineage_wf files
+>>refined bins lineage_wf
+>>>lineage_wf files
 
->unbinned lineage_wf
->>lineage_wf files
+>>unbinned lineage_wf
+>>>lineage_wf files
 
 ***
 
