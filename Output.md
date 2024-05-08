@@ -122,8 +122,13 @@ mutliqc_report.html
 
 ## pipeline_info
 execution report of run (.html)
+
 execution timeline of run (.html)
+
 execution trace of run (.txt)
+
 params (.json)
+
 pipeline dag (.html)
+
 software versions (.yml)
