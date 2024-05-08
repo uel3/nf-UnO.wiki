@@ -88,8 +88,11 @@ QC
 
 CheckM
 >refined bins QA (.txt)
+
 >refined bins lineage_wf (.tsv)
+
 >unbinned QA (.txt)
+
 >unbinned lineage_wf (.tsv)
 
 >refined bins lineage_wf
@@ -108,7 +111,9 @@ multiqc_data
 
 multiqc_plots
 > pdf (pdf plots from fastqc)
+
 > png (png plots from fastqc)
+
 > svg (svg plots from fastqc)
 
 mutliqc_report.html 
