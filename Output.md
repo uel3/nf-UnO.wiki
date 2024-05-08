@@ -1,6 +1,31 @@
 This document describes the output produced by the nf-core-uno pipeline. 
 
 The directories listed below will be created in the results directory (provided on the command line by the user) after the pipeline has finished:
+***
+
+## MIDAS2
+midas2_output
+> Read set (name)
+> > species
+> > > midas_run_species log (.log)
+> > > profile of species in read set from uhgg database (.tsv)
+> > snps
+> > > species pileup (.lz4)
+> > > midas_run_snps log (.log)
+> > > summary of species in reads from species profile (.tsv)
+***
+
+## FastQC
+output for each read (.html, .zip)
+
+***
+
+## Trimmomatic
+Trimmomatic log for each read set (.log)
+Paired reads for each read set (.fasta.gz)
+Unpaired read for each read set (fasta.gz)
+
+***
 ## Assembly
 MEGAHIT
 > Co-Assembly(.fa.gz)
@@ -12,12 +37,6 @@ MEGAHIT
 > > > reads mapped to assembly index for each read set (.bam,.bai)
 
 ***
-
-## FastQC
-output for each read (.html, .zip)
-
-***
-
 ## GenomeBinning
 DASTool
 
@@ -66,19 +85,6 @@ discarded
 
 ***
 
-## MIDAS2
-midas2_output
-> Read set (name)
-> > species
-> > > midas_run_species log (.log)
-> > > profile of species in read set from uhgg database (.tsv)
-> > snps
-> > > species pileup (.lz4)
-> > > midas_run_snps log (.log)
-> > > summary of species in reads from species profile (.tsv)
-
-***
-
 ## multiqc
 multiqc_data
 > multiqc plots of fastqc output
@@ -97,10 +103,3 @@ execution trace of run (.txt)
 params (.json)
 pipeline dag (.html)
 software versions (.yml)
-
-***
-
-## Trimmomatic
-Trimmomatic log for each read set (.log)
-Paired reads for each read set (.fasta.gz)
-Unpaired read for each read set (fasta.gz)
