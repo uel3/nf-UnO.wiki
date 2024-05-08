@@ -101,12 +101,16 @@ CheckM
 ***
 
 ## multiqc
+
 multiqc_data
+
 > multiqc plots of fastqc output
+
 multiqc_plots
 > pdf (pdf plots from fastqc)
 > png (png plots from fastqc)
 > svg (svg plots from fastqc)
+
 mutliqc_report.html 
 
 ***
