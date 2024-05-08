@@ -82,17 +82,22 @@ discarded
 > unbinned
 > > discarded
 > > > discarded contigs (fa.gz)
+
 QC
 >checkm_summary (.tsv)
+
 CheckM
 >refined bins QA (.txt)
 >refined bins lineage_wf (.tsv)
 >unbinned QA (.txt)
 >unbinned lineage_wf (.tsv)
+
 >refined bins lineage_wf
 >>lineage_wf files
+
 >unbinned lineage_wf
 >>lineage_wf files
+
 ***
 
 ## multiqc
