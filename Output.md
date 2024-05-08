@@ -33,6 +33,11 @@ Paired reads for each read set (.fasta.gz)
 Unpaired read for each read set (fasta.gz)
 
 ***
+## QC_shortreads
+remove_host
+>bowtie2 logs for reads aligning to host genome (.log)
+
+***
 ## Assembly
 MEGAHIT
 > Co-Assembly(.fa.gz)
