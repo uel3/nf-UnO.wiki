@@ -1,4 +1,4 @@
-![General nf-uno workflow and output](https://github.com/uel3/nf-core-uno/blob/master/images/nf-uno_diagram.pdf)This document describes the output produced by the nf-core-uno pipeline. 
+This document describes the output produced by the nf-core-uno pipeline. 
 
 The directories listed below will be created in the results directory (provided on the command line by the user) after the pipeline has finished:
 ***
