@@ -4,143 +4,131 @@ The directories listed below will be created in the results directory (provided 
 ***
 
 ## MIDAS2
-midas2_output
-> Read set (name)
+Taxonomic classification output by MIDAS2
+> combined_midas2_report.yaml
+>> Combined MIDAS2 taxonomic classification of all input reads formatted for MultiQC
 
-> > species
+> midas2_species_ID_mqc.tsv
+>> Combined MIDAS2 taxonomic classification of all input reads
 
-> > > midas_run_species log (.log)
+> midas2_output
+>> Directory containing read specific midas2 output
 
-> > > profile of species in read set from uhgg database (.tsv)
 
-> > snps
-
-> > > species pileup (.lz4)
-
-> > > midas_run_snps log (.log)
-
-> > > summary of species in reads from species profile (.tsv)
 ***
 
 ## FastQC
-output for each read (.html, .zip)
+FastQC metrics for filtered sequencing reads with host contamination, low-quality sequences, and adapter sequences removed
+> trimmed_(1,2)_fastqc.zip
+
+> trimmed_(1,2)_fastqc.html
 
 ***
 
 ## Trimmomatic
-Trimmomatic log for each read set (.log)
-Paired reads for each read set (.fasta.gz)
-Unpaired read for each read set (fasta.gz)
+Trimmomatic output and filtered sequencing reads with host contamination, low-quality sequences, and adapter sequences removed
+
+> .log
+
+> paired_trim(1,2).fastq.gz
+
+> unpaired_trim(1,2).fastqc.gz
+
+>.summary
 
 ***
 ## QC_shortreads
-remove_host
->bowtie2 logs for reads aligning to host genome (.log)
+Bowtie2 logs for reads aligning to host genome
+>remove_host
+>>host_removed.bowtie2.log
+
 
 ***
 ## Assembly
-MEGAHIT
-> Co-Assembly(.fa.gz)
-> MEGAHIT Co-Assembly (.log)
-> QC
-> > group-_group_
-> > > bowtie2.log for each read set
+Outbreak co-assembly file, binning preparation read mapping files, and their respective log files. 
+>MEGAHIT
+>> contigs.fa.gz
+>> .log
 
-> > > reads mapped to assembly index for each read set (.bam,.bai)
+> QC 
+> > >.bam
+> > >.bam.bai
+> > > bowtie2.log
+
 
 ***
 ## GenomeBinning
-DASTool
+Output from MaxBin2, MetaBat2, and DASTool which includes bins (MAGs) and their respective log files. Read depth summary and heatmap from read mapping to bins. CheckM bin evaluation. 
+>DASTool
+> > .eval
 
-> DAStool bin evaluations (.eval)
+> > contig2bin.tsv 
 
-> Merged contig2bin file for MaxBin2 and MetaBat2 (.tsv)
+> > .log
 
-> DASTool log (.log)
+> > .summary.tsv
 
-> DASTool refined bins (.tsv)
+> > .seqlength
 
-> contig sequence lengths (.seqlength)
+> > bins
 
-bins
-> refined bins (.fa)
+> > unbinned
 
-unbinned 
-> unbinned contigs (.fa)
+>depths
+> >bins
+> > >bin_depth_summary.tsv
 
-depths
-> bins
-> > summary of bin depths (.tsv)
+> > >heatmap.png
 
-> > heatmap of depths for each read set across refined bins (.png)
+> >contig
 
-> contig
 
-> > merged contigs depths from MaxBin2 contig2bin and MetaBat2 contig2bin (.txt.gz)
+>MaxBin2
+> > bins
 
-MaxBin2
-> bins
-> > MaxBin2 bins (fa.gz)
-> discarded
-> > MaxBin2 contigs that we too short (.gz)
-> unbinned
 > > discarded
-> > > discarded contigs (fa.gz)
 
-MetaBat2
-> MetaBat2 bins (fa.gz)
-discarded
-> contigs of low depth and short length (.fa.gz)
-> unbinned
-> > discarded
-> > > discarded contigs (fa.gz)
 
-QC
->checkm_summary (.tsv)
+>MetaBat2
+>> .fa.gz
 
->CheckM
->>refined bins QA (.txt)
+> >discarded
 
->>refined bins lineage_wf (.tsv)
+> >unbinned
 
->>unbinned QA (.txt)
+>QC
+>>checkm_report.qc.yaml
 
->>unbinned lineage_wf (.tsv)
+>>checkm_summary.qc.tsv
 
->>refined bins lineage_wf
->>>lineage_wf files
+>>CheckM
+>>>_qa.txt
 
->>unbinned lineage_wf
->>>lineage_wf files
+>>>_wf.tsv
 
 ***
 
 ## multiqc
+Output data generated and compiled MultiQC report.  
 
-multiqc_data
+>multiqc_data
 
-> multiqc plots of fastqc output
+>multiqc_plots
 
-multiqc_plots
-> pdf (pdf plots from fastqc)
-
-> png (png plots from fastqc)
-
-> svg (svg plots from fastqc)
-
-mutliqc_report.html 
+>mutliqc_report.html 
 
 ***
 
 ## pipeline_info
-execution report of run (.html)
+Nextflow outputs of pipeline run including run reports, parameters used, and software versions
+>execution_report.html
 
-execution timeline of run (.html)
+>execution_timeline.html
 
-execution trace of run (.txt)
+>execution_trace.txt
 
-params (.json)
+>params.json
 
-pipeline dag (.html)
+>pipeline_dag.html
 
-software versions (.yml)
+>software_versions.yml
