@@ -108,6 +108,30 @@ Output from MaxBin2, MetaBat2, and DASTool which includes bins (MAGs) and their 
 
 ***
 
+## Taxonomy
+Output from GTDB-tk for MaxBin2, MetaBAT2, and DASTool bins for archeal and bacterial taxonomy along with their respective log files and warnings. 
+>GTDB-Tk
+>> gtdbtk.ar53.markers_summary.tsv
+
+>> gtdbtk.bac120.filtered.tsv
+
+>> gtdbtk.bac120.markers_summary.tsv
+
+>> gtdbtk.bac120.msa.fasta.gz
+
+>> gtdbtk.bac120.summary.tsv
+
+>> gtdbtk.bac120.user_msa.fasta.gz
+
+>> gtdbtk.backbone.bac120.classify.tree.gz
+
+>> gtdbtk.failed_genomes.tsv
+
+>> gtdbtk.log
+
+>> gtdbtk.warnings.log
+
+***
 ## multiqc
 Output data generated and compiled MultiQC report.  
 
