@@ -1,4 +1,4 @@
-This document describes the output produced by the nf-core-uno pipeline. 
+This document describes the output produced by the nf-uno pipeline. 
 
 The directories listed below will be created in the results directory (provided on the command line by the user) after the pipeline has finished:
 ***
